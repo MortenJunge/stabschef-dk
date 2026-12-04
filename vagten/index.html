@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vagten — Stabschef</title>
+    <meta name="description" content="Dagens ordre: strøm, CO₂, vejr og skrald." />
+    <meta name="theme-color" content="#0e0d0b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css?v=uge5" />
+  </head>
+  <body>
+    <a class="skip" href="#indhold">Spring til indhold</a>
+    <div class="stage">
+      <div class="frame">
+        <span class="corner tl" aria-hidden="true"></span>
+        <span class="corner tr" aria-hidden="true"></span>
+        <span class="corner bl" aria-hidden="true"></span>
+        <span class="corner br" aria-hidden="true"></span>
+        <header class="mast">
+          <p class="mast-place">Stabschef</p>
+          <p class="mast-year">Dør</p>
+        </header>
+        <main id="indhold">
+          <div id="board" class="room">
+            <h1>Vagten</h1>
+            <p class="room-status">Henter dagens ordre…</p>
+          </div>
+          <a class="back" href="/">Til hoveddøren</a>
+        </main>
+        <script type="module" src="/vagten/board.js"></script>
+        <footer class="colophon">
+          <p>Vagten</p>
+          <p>Åben</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stabschef</title>
+    <meta name="description" content="Stabschef — husets hovedkvarter. Morgenordre, tavle og uge for alle der bor der." />
+    <meta name="theme-color" content="#0e0d0b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css?v=20261203a" />
+  </head>
+  <body>
+    <a class="skip" href="#indhold">Spring til indhold</a>
+    <div class="stage">
+      <div class="frame">
+        <span class="corner tl" aria-hidden="true"></span>
+        <span class="corner tr" aria-hidden="true"></span>
+        <span class="corner bl" aria-hidden="true"></span>
+        <span class="corner br" aria-hidden="true"></span>
+        <header class="mast">
+          <p class="mast-place">Hovedkvarter</p>
+          <p class="mast-year"><time datetime="2026">2026</time></p>
+        </header>
+        <main id="indhold">
+          <section class="hero">
+            <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="48" cy="48" r="45" stroke="currentColor" stroke-width="1.1" />
+            <circle cx="48" cy="48" r="40" stroke="currentColor" stroke-width="0.55" />
+            <path d="M31 36 L48 22 L65 36" stroke="currentColor" stroke-width="1.35" />
+            <rect x="34" y="36" width="28" height="34" stroke="currentColor" stroke-width="1.35" />
+            <path d="M48 36 v34" stroke="currentColor" stroke-width="1.35" />
+            <circle cx="53.2" cy="54" r="1.35" fill="currentColor" />
+          </svg>
+        </div>
+            <h1>Stabschef</h1>
+            <p class="lede">Husets hovedkvarter.</p>
+          </section>
+          <section class="briefing" id="briefing" hidden aria-labelledby="brief-heading">
+            <h2 id="brief-heading">Næste 24 timer</h2>
+            <p class="brief-kicker">Husets morgenordre</p>
+            <ul class="brief-list" id="brief-list"></ul>
+            <p class="brief-geo-wrap" id="brief-geo" hidden>
+              <button type="button" class="brief-geo" id="brief-geo-btn">Brug husets position til vejret</button>
+            </p>
+          </section>
+          <section class="tavle" id="tavle" aria-labelledby="tavle-heading">
+            <h2 id="tavle-heading">Tavle</h2>
+            <div id="tavle-board"></div>
+          </section>
+          <section class="ugen" id="ugen" hidden aria-labelledby="ugen-heading">
+            <h2 id="ugen-heading">Ugen</h2>
+            <div id="ugen-board"></div>
+          </section>
+          <section class="blink" aria-labelledby="ned-heading">
+            <h2 id="ned-heading">Nedtælling</h2>
+            <div class="blink-card" id="nedtaelling">
+              <p class="blink-line">Tæller ned til de store dage…</p>
+            </div>
+          </section>
+          <section class="doors" aria-labelledby="dore-heading">
+            <h2 id="dore-heading">Døre</h2>
+            <ul class="door-list">
+              <li><a class="door" href="/tavle/"><span class="door-name">Tavle</span><span class="door-state">Åben</span></a></li>
+              <li><a class="door" href="/vagten/"><span class="door-name">Vagten</span><span class="door-state">Åben</span></a></li>
+              <li><a class="door" href="/benzin/"><span class="door-name">Benzin</span><span class="door-state">Åben</span></a></li>
+              <li><a class="door" href="/vejret/"><span class="door-name">Vejret</span><span class="door-state">Åben</span></a></li>
+              <li><a class="door" href="/sporten/"><span class="door-name">Sporten</span><span class="door-state">Åben</span></a></li>
+              <li><a class="door" href="/bots/"><span class="door-name">Botter</span><span class="door-state">Åben</span></a></li>
+              <li><a class="door" href="/trafik/"><span class="door-name">Trafik</span><span class="door-state">Åben</span></a></li>
+            </ul>
+          </section>
+        </main>
+        <script type="module" src="/js/hjem.js"></script>
+        <footer class="colophon">
+          <p>Hoveddør</p>
+          <p>Åben</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

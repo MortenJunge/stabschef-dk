@@ -1,0 +1,15 @@
+# Pages project `stabschef`. Output is the repo root (same as dashboard `/`).
+name = "stabschef"
+pages_build_output_dir = "."
+compatibility_date = "2026-09-11"
+
+# Household notice board. Binding name TAVLE. House PIN is hashed; no user accounts.
+[[kv_namespaces]]
+binding = "TAVLE"
+id = "86102273d7a64201b58bd30b51232d08"
+
+# Bot status board. Secrets BOTS_STATUS_KEY, BOTS_VIEW_PASSWORD, and GITHUB_BOTS_READ_TOKEN are Pages
+# variables (encrypted), not values in this file.
+[[kv_namespaces]]
+binding = "BOTS_KV"
+id = "40849b34060740f4aa42702b2118ca76"

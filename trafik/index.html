@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trafik — Stabschef</title>
+    <meta name="description" content="Besøg og sidevisninger for de seneste 7 og 30 dage samt et kort over aktive besøgssteder." />
+    <meta name="theme-color" content="#0e0d0b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css?v=20261128b" />
+  </head>
+  <body>
+    <a class="skip" href="#indhold">Spring til indhold</a>
+    <div class="stage">
+      <div class="frame">
+        <span class="corner tl" aria-hidden="true"></span>
+        <span class="corner tr" aria-hidden="true"></span>
+        <span class="corner bl" aria-hidden="true"></span>
+        <span class="corner br" aria-hidden="true"></span>
+        <header class="mast">
+          <p class="mast-place">Stabschef</p>
+          <p class="mast-year">Dør</p>
+        </header>
+        <main id="indhold">
+          <div class="ops">
+            <h1>Trafik</h1>
+            <p class="lede">Et øjebliksbillede af de mest aktive besøgssteder fra de seneste 30 dage.</p>
+            <section class="trend trafik-map-section" aria-labelledby="trafik-map-heading">
+              <div class="trafik-map-heading">
+                <h2 id="trafik-map-heading">Kort</h2>
+                <div class="trafik-map-toggle" aria-label="Kortudsnit">
+                  <button class="trafik-map-button is-active" type="button" data-map-view="world" aria-pressed="true">Verden</button>
+                  <button class="trafik-map-button" type="button" data-map-view="europe" aria-pressed="false">Europa</button>
+                </div>
+              </div>
+              <div class="trafik-map-frame">
+                <svg id="trafik-map" class="trafik-map" viewBox="0 0 1000 500" role="img" aria-labelledby="trafik-map-title trafik-map-desc">
+                  <title id="trafik-map-title">Besøgskort</title>
+                  <desc id="trafik-map-desc">Verdenskort med punkter for et statisk udsnit af besøg.</desc>
+                  <image href="/trafik/world-land-110m.svg" width="1000" height="500"></image>
+                  <g id="trafik-map-points"></g>
+                </svg>
+              </div>
+              <ul class="trafik-map-legend" aria-label="Signaturforklaring">
+                <li><span class="trafik-key trafik-key-mechanical" aria-hidden="true"></span>Rød = datacenter/mekanisk</li>
+                <li><span class="trafik-key trafik-key-human" aria-hidden="true"></span>Grøn = evt. menneske</li>
+                <li><span class="trafik-key trafik-key-unknown" aria-hidden="true"></span>Grå stiplet = kun land</li>
+              </ul>
+              <p class="trafik-map-summary">Mekanisk 23.300 · Evt. menneske 6.430 · Ukendt 4.400 (top-IP'er, 30 dage)</p>
+              <p id="trafik-map-detail" class="trafik-map-detail" aria-live="polite">Vælg et punkt på kortet.</p>
+            </section>
+            <section class="trend" aria-labelledby="live-heading">
+              <h2 id="live-heading">Live trafik</h2>
+              <div id="board" class="trafik-live">
+                <p class="room-status">Henter trafikdata…</p>
+              </div>
+            </section>
+          </div>
+          <a class="back" href="/">Til hoveddøren</a>
+        </main>
+        <script type="module" src="/trafik/map.js"></script>
+        <script type="module" src="/trafik/board.js"></script>
+        <footer class="colophon">
+          <p>Trafik</p>
+          <p>Åben</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
